@@ -10,8 +10,8 @@ ___
 
 
 - [2.1 Работа с изображениями - CNN. (04.12.2026 - 07.12.2026)](Lecture%2007)
-
-
+- [2.2 PyTorch Lightning (12.12.2026)](Lecture%2008)
+- [2.3 Early stopping, lr scheduling. BatchNorm & Dropout в CNN (14.12.2026)](Lecture%2009)
 
 ______
 
@@ -20,3 +20,4 @@ ______
 | #    |   Тема   |  Max Балл | Жесткий Дедлайн |
 |------|----------|-----------|-----------------|
 | [ДЗ 1](HW/hw_1/itmo_dl_course_hw_1.md) | Создание и обучение MLP | 10 | 22.12.2026 20:00 МСК|
+| [ДЗ 2](HW/itmo_dl_course_hw_2.md) | Классификатор FashionMNIST на PyTorch Lightning | 10 | 22.12.2026 20:00 МСК|
