@@ -20,4 +20,4 @@ ______
 | #    |   Тема   |  Max Балл | Жесткий Дедлайн |
 |------|----------|-----------|-----------------|
 | [ДЗ 1](HW/hw_1/itmo_dl_course_hw_1.md) | Создание и обучение MLP | 10 | 22.12.2026 20:00 МСК|
-| [ДЗ 2](HW/itmo_dl_course_hw_2.md) | Классификатор FashionMNIST на PyTorch Lightning | 10 | 22.12.2026 20:00 МСК|
+| [ДЗ 2](HW/itmo_dl_course_hw_2.md) | Классификатор FashionMNIST на PyTorch Lightning | 10 | 30.12.2026 20:00 МСК|
